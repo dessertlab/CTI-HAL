@@ -1,3 +1,22 @@
+# Overview
+
+Organizations are increasingly targeted by Advanced Persistent Threats (APTs), which involve complex, multi-stage tactics and diverse techniques. Cyber Threat Intelligence (CTI) sources, such as incident reports and security blogs, provide valuable insights, but are often unstructured and in natural language, making it difficult to automatically extract information. Recent studies have explored the use of AI to perform automatic extraction from CTI data, leveraging existing CTI datasets for performance evaluation and fine-tuning. However, they present challenges and limitations that impact their effectiveness. To overcome these issues, we introduce a novel dataset (CTI-HAL) manually constructed from CTI reports and structured according to the MITRE ATT&CK framework.
+
+If you use CTI-HAL in your research, please cite the following paper:
+
+```bibtex
+@inproceedings{cti-hal,
+  title     = {{CTI-HAL: A Human-Annotated Dataset for Cyber Threat Intelligence Analysis}},
+  author    = {Della Penna, Sofia and Natella, Roberto and Orbinato, Vittorio and Parracino, Lorenzo and Pianese, Luciano},
+  year      = {2025},
+  booktitle = {2025 IEEE European Symposium on Security and Privacy Workshops (EuroS&PW)},
+  pages     = {69-78},
+  publisher = {IEEE Computer Society},
+  doi       = {10.1109/EuroSPW67616.2025.00014}
+}
+```
+
+
 # Cyber Threat Intelligence Dataset
 
 This dataset contains multiple reports related to various cyber threat groups. Below are tables summarizing the available documents.
