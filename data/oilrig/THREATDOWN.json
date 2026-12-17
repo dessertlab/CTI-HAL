@@ -285,7 +285,7 @@
                 "TA0004"
             ],
             "technique_name": "BOOT OR LOGON AUTOSTART EXECUTION",
-            "sub_technique_name": "REGISTRY RUN KEYS/STARTUP FOLDER",
+            "sub_technique_name": "REGISTRY RUN KEYS / STARTUP FOLDER",
             "sub_technique": "T1547.001",
             "description": "This technique involves using the Windows Registry or startup folder to ensure that malicious executables are run at system startup or user logon.",
             "tool_name": null,
@@ -408,7 +408,7 @@
                 "TA0011"
             ],
             "technique_name": "DYNAMIC RESOLUTION",
-            "sub_technique_name": "DOMAIN GENERATION ALGORITHM",
+            "sub_technique_name": "DOMAIN GENERATION ALGORITHMS",
             "sub_technique": "T1568.002",
             "description": "The malware uses a Pseudo-Random Number Generator (PRNG), such as the Mersenne Twister, to generate subdomains dynamically.",
             "tool_name": null,

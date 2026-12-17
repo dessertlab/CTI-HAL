@@ -58,7 +58,7 @@
 
    TECHNIQUE: EVENT TRIGGERED EXECUTION (T1546)
 
-   SUB-TECHNIQUE: WINDOWS INSTRUMENTATION EVENT SUBSCRIPTION (T1546.003)
+   SUB-TECHNIQUE: WINDOWS MANAGEMENT INSTRUMENTATION EVENT SUBSCRIPTION (T1546.003)
 
    DESCRIPTION: The use of WMI to maintain persistence on the system. POSHSPY uses WMI to store and persist the backdoor code.
 
@@ -375,11 +375,11 @@
 
    SOURCE: TEXT
 
-   TACTIC: DEFENDE EVASION (TA0005)
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: INDICATOR REMOVAL (T1070)
 
-   SUB-TECHNIQUE: TIMESTAMP (T1070.006)
+   SUB-TECHNIQUE: TIMESTOMP (T1070.006)
 
    DESCRIPTION: This TTP describes the action of modifying or manipulating file timestamps to hide malware activities, making it more difficult to detect and analyze operations performed on the system.
 
@@ -398,7 +398,7 @@
 
    TECHNIQUE: ENCRYPTED CHANNEL (T1573)
 
-   SUB-TECHNIQUE: SYMMETIC CRYPTOGRAPHY (T1573.001), ASYMMETIC CRYPTOGRAPHY (T1573.002)
+   SUB-TECHNIQUE: SYMMETRIC CRYPTOGRAPHY (T1573.001), ASYMMETRIC CRYPTOGRAPHY (T1573.002)
 
    DESCRIPTION:  to the use of asymmetric encryption algorithms, such as RSA, and symmetric encryption algorithms, such as AES, to protect communications, making it more difficult for defenders to monitor and intercept communications.
 

@@ -14,7 +14,7 @@
             ],
             "technique_name": "PHISHING",
             "sub_technique_name": "SPEARPHISHING LINK",
-            "sub_technique": "T1566.001",
+            "sub_technique": "T1566.002",
             "description": "Adversaries may send spearphishing emails with a malicious link in an attempt to gain access to victim systems.",
             "tool_name": null,
             "tool": null,

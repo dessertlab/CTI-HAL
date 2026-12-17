@@ -68,7 +68,7 @@
             "id": "009",
             "source": "TEXT",
             "tactic_name": [
-                "CREDENTIALS ACCESS"
+                "CREDENTIAL ACCESS"
             ],
             "tactic": [
                 "TA0006"

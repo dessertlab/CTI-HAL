@@ -14,7 +14,7 @@
                 "TA0004",
                 "TA0003"
             ],
-            "technique_name": "EVENT TRIGGER EXECUTION",
+            "technique_name": "EVENT TRIGGERED EXECUTION",
             "sub_technique_name": "APPLICATION SHIMMING",
             "sub_technique": "T1546.011",
             "description": "FIN7 leveraged an application shim database to achieve persistent access on systems in multiple environments.",

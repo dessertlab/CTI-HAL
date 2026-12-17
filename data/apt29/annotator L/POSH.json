@@ -85,7 +85,7 @@
                 "TA0003"
             ],
             "technique_name": "EVENT TRIGGERED EXECUTION",
-            "sub_technique_name": "WINDOWS INSTRUMENTATION EVENT SUBSCRIPTION",
+            "sub_technique_name": "WINDOWS MANAGEMENT INSTRUMENTATION EVENT SUBSCRIPTION",
             "sub_technique": "T1546.003",
             "description": "The use of WMI to maintain persistence on the system. POSHSPY uses WMI to store and persist the backdoor code.",
             "tool_name": null,
@@ -475,13 +475,13 @@
             "id": "017",
             "source": "TEXT",
             "tactic_name": [
-                "DEFENDE EVASION"
+                "DEFENSE EVASION"
             ],
             "tactic": [
                 "TA0005"
             ],
             "technique_name": "INDICATOR REMOVAL",
-            "sub_technique_name": "TIMESTAMP",
+            "sub_technique_name": "TIMESTOMP",
             "sub_technique": "T1070.006",
             "description": "This TTP describes the action of modifying or manipulating file timestamps to hide malware activities, making it more difficult to detect and analyze operations performed on the system.",
             "tool_name": null,
@@ -504,7 +504,7 @@
                 "TA0011"
             ],
             "technique_name": "ENCRYPTED CHANNEL",
-            "sub_technique_name": "SYMMETIC CRYPTOGRAPHY (T1573.001), ASYMMETIC CRYPTOGRAPHY",
+            "sub_technique_name": "SYMMETRIC CRYPTOGRAPHY (T1573.001), ASYMMETRIC CRYPTOGRAPHY",
             "sub_technique": "T1573.002",
             "description": "to the use of asymmetric encryption algorithms, such as RSA, and symmetric encryption algorithms, such as AES, to protect communications, making it more difficult for defenders to monitor and intercept communications.",
             "tool_name": null,

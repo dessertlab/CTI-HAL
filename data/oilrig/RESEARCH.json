@@ -13,8 +13,8 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEARPHISHIN VIA SERVICE",
-            "sub_technique": "T1566.002",
+            "sub_technique_name": "SPEARPHISHING VIA SERVICE",
+            "sub_technique": "T1566.003",
             "description": "APT34's use of LinkedIn messages to deliver booby-trapped job opportunity documents is an example of spearphishing via a service",
             "tool_name": null,
             "tool": null,
@@ -99,10 +99,10 @@
             "id": "004",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "COMMAND AND CONTROL"
             ],
             "tactic": [
-                null
+                "TA0011"
             ],
             "technique_name": "APPLICATION LAYER PROTOCOL",
             "sub_technique_name": "WEB PROTOCOLS",

@@ -7,7 +7,7 @@
 
    SOURCE: TEXT
 
-   TACTIC:
+   TACTIC: COMMAND AND CONTROL (TA0011)
 
    TECHNIQUE: REMOTE ACCESS SOFTWARE (T1219)
 
@@ -91,11 +91,11 @@
 
    SOURCE: TEXT
 
-   TACTIC:
+   TACTIC: PRIVILEGE ESCALATION (TA0004), DEFENSE EVASION (TA0005)
 
    TECHNIQUE: PROCESS INJECTION (T1055)
 
-   SUB-TECHNIQUE: DYNAMIC-LINK LIBRARY (T1055.001)
+   SUB-TECHNIQUE: DYNAMIC-LINK LIBRARY INJECTION (T1055.001)
 
    DESCRIPTION: Creating a thread to execute the bootstrap code for loading a DLL is an example of process injection. This technique is used to inject malicious code into another process's address space, which helps evade detection by running malicious code within a legitimate process.
 
@@ -137,7 +137,7 @@
 
    TECHNIQUE: EVENT TRIGGERED EXECUTION (T1546)
 
-   SUB-TECHNIQUE: APPLICAITON SHIMMING (T1546.011)
+   SUB-TECHNIQUE: APPLICATION SHIMMING (T1546.011)
 
    DESCRIPTION: Application Shimming is a technique that involves modifying how applications are executed on the system by creating a custom compatibility shim. In this case, FIN7 creates a shim for services.exe to ensure the malicious payload is executed whenever the service starts, achieving persistence. This is done by adding the shim to the shim database using the sdbinst.exe tool.
 
@@ -154,11 +154,11 @@
 
    SOURCE: TEXT
 
-   TACTIC:
+   TACTIC: PRIVILEGE ESCALATION (TA0004), DEFENSE EVASION (TA0005)
 
    TECHNIQUE: PROCESS INJECTION (T1055)
 
-   SUB-TECHNIQUE: DYNAMIC-LINK LIBRARY (T1055.001)
+   SUB-TECHNIQUE: DYNAMIC-LINK LIBRARY INJECTION (T1055.001)
 
    DESCRIPTION: Injecting malicious code into the memory of legitimate processes such as svchost.exe, wuauclt.exe, and explorer.exe. 
 

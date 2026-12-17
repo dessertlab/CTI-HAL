@@ -123,9 +123,9 @@
 
    TACTIC: EXECUTION (TA0002)
 
-   TECHNIQUE: MALICIOUS FILE (T1204)
+   TECHNIQUE: USER EXECUTION (T1204)
 
-   SUB-TECHNIQUE: -
+   SUB-TECHNIQUE: MALICIOUS FILE (T1204.002)
 
    DESCRIPTION: An adversary may rely upon a user opening a malicious file in order to gain execution.
 
@@ -274,7 +274,7 @@
 
    TECHNIQUE: PROCESS INJECTION (T1055)
 
-   SUB-TECHNIQUE: DLL INJECTION (T1055.001)
+   SUB-TECHNIQUE: DYNAMIC-LINK LIBRARY INJECTION (T1055.001)
 
    DESCRIPTION: Adversaries may inject dynamic-link libraries (DLLs).
 

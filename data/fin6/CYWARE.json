@@ -186,7 +186,7 @@
             "source": "TEXT",
             "tactic_name": [
                 "PERSISTENCE",
-                "PRIVILEGE ESCLATION"
+                "PRIVILEGE ESCALATION"
             ],
             "tactic": [
                 "TA0003",
@@ -265,7 +265,7 @@
             "id": "009",
             "source": "TEXT",
             "tactic_name": [
-                "PRIVILEGE ESCLATION"
+                "PRIVILEGE ESCALATION"
             ],
             "tactic": [
                 "TA0004"

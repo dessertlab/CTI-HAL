@@ -35,7 +35,7 @@
 
    SOURCE: TEXT
 
-   TACTIC:
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: OBFUSCATED FILES OR INFORMATION (T1027)
 
@@ -98,7 +98,7 @@
 
    TECHNIQUE: APPLICATION LAYER PROTOCOL (T1071)
 
-   SUB-TECHNIQUE: WEB PROTOCOLS (T1071)
+   SUB-TECHNIQUE: WEB PROTOCOLS (T1071.001)
 
    DESCRIPTION: BOOSTWRITE communicates over the internet using a common protocol to connect to a hardcoded IP address and retrieve the decryption key and IV. This technique involves using standard web protocols to communicate with a command-and-control (C2) server.
 

@@ -11,7 +11,7 @@
 
    TECHNIQUE: SUPPLY CHAIN COMPROMISE (T1195)
 
-   SUB-TECHNIQUE: SUPPLY CHAIN COMPROMISE: SOFTWARE SUPPLY CHAIN (T1195.002)
+   SUB-TECHNIQUE: COMPROMISE SOFTWARE SUPPLY CHAIN (T1195.002)
 
    DESCRIPTION: Adversaries may manipulate application software prior to receipt by a final consumer for the purpose of data or system compromise.
 
@@ -47,7 +47,7 @@
 
    TACTIC: IMPACT (TA0040)
 
-   TECHNIQUE: ENCRYPTION FOR IMPACT (T1486)
+   TECHNIQUE: DATA ENCRYPTED FOR IMPACT (T1486)
 
    SUB-TECHNIQUE: -
 
@@ -85,7 +85,7 @@
 
    TACTIC: IMPACT (TA0040)
 
-   TECHNIQUE: ENCRYPTION FOR IMPACT (T1486)
+   TECHNIQUE: DATA ENCRYPTED FOR IMPACT (T1486)
 
    SUB-TECHNIQUE: -
 
@@ -106,7 +106,7 @@
 
    TECHNIQUE: OBFUSCATED FILES OR INFORMATION (T1027)
 
-   SUB-TECHNIQUE: ENCRYPTED/ENCODED FILE (T1027.013)
+   SUB-TECHNIQUE: ENCRYPTED/ENCODED FILES (T1027.013)
 
    DESCRIPTION: Adversaries may encrypt or encode files to obfuscate strings, bytes, and other specific patterns to impede detection.
 
@@ -123,7 +123,7 @@
 
    TACTIC: IMPACT (TA0040)
 
-   TECHNIQUE: ENCRYPTION FOR IMPACT (T1486)
+   TECHNIQUE: DATA ENCRYPTED FOR IMPACT (T1486)
 
    SUB-TECHNIQUE: -
 
@@ -136,13 +136,13 @@
  * Page #4:
    > After the encryption routine completes, the sample will attempt to remove forensic artifacts of its activities by utilizing cmd.exe to run the command listed in the table below.
 
-   D: 008
+   ID: 008
 
    SOURCE: TEXT
 
    TACTIC: DEFENSE EVASION (TA0005)
 
-   TECHNIQUE: INDICATOR REMOVAL ON HOST (T1070)
+   TECHNIQUE: INDICATOR REMOVAL (T1070)
 
    SUB-TECHNIQUE: -
 
@@ -250,13 +250,13 @@
  * Page #6:
    > After the alterations have completed the sample will remove forensic artifacts
 
-   D: 015
+   ID: 015
 
    SOURCE: TEXT
 
    TACTIC: DEFENSE EVASION (TA0005)
 
-   TECHNIQUE: INDICATOR REMOVAL ON HOST (T1070)
+   TECHNIQUE: INDICATOR REMOVAL (T1070)
 
    SUB-TECHNIQUE: -
 
@@ -275,7 +275,7 @@
 
    TACTIC: IMPACT (TA0040)
 
-   TECHNIQUE: ENCRYPTION FOR IMPACT (T1486)
+   TECHNIQUE: DATA ENCRYPTED FOR IMPACT (T1486)
 
    SUB-TECHNIQUE: -
 
@@ -353,7 +353,7 @@
 
    TECHNIQUE: OBFUSCATED FILES OR INFORMATION (T1027)
 
-   SUB-TECHNIQUE: ENCRYPTED/ENCODED FILE (T1027.013)
+   SUB-TECHNIQUE: ENCRYPTED/ENCODED FILES (T1027.013)
 
    DESCRIPTION: Adversaries may encrypt or encode files to obfuscate strings, bytes, and other specific patterns to impede detection.
 
@@ -372,7 +372,7 @@
 
    TECHNIQUE: OBFUSCATED FILES OR INFORMATION (T1027)
 
-   SUB-TECHNIQUE: ENCRYPTED/ENCODED FILE (T1027.013)
+   SUB-TECHNIQUE: ENCRYPTED/ENCODED FILES (T1027.013)
 
    DESCRIPTION: Adversaries may encrypt or encode files to obfuscate strings, bytes, and other specific patterns to impede detection.
 

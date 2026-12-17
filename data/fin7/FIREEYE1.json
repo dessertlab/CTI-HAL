@@ -61,10 +61,10 @@
             "id": "002",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "DEFENSE EVASION"
             ],
             "tactic": [
-                null
+                "TA0005"
             ],
             "technique_name": "OBFUSCATED FILES OR INFORMATION",
             "sub_technique_name": null,
@@ -159,7 +159,7 @@
             ],
             "technique_name": "APPLICATION LAYER PROTOCOL",
             "sub_technique_name": "WEB PROTOCOLS",
-            "sub_technique": "T1071",
+            "sub_technique": "T1071.001",
             "description": "BOOSTWRITE communicates over the internet using a common protocol to connect to a hardcoded IP address and retrieve the decryption key and IV. This technique involves using standard web protocols to communicate with a command-and-control (C2) server.",
             "tool_name": [
                 "BOOSTWRITE"

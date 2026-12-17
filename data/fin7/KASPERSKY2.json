@@ -132,10 +132,14 @@
             "id": "006",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "EXECUTION",
+                "PERSISTENCE",
+                "PRIVILEGE ESCALATION"
             ],
             "tactic": [
-                null
+                "TA0002",
+                "TA0003",
+                "TA0004"
             ],
             "technique_name": "SCHEDULED TASK/JOB",
             "sub_technique_name": "SCHEDULED TASK",
@@ -163,7 +167,7 @@
                 "TA0002"
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
-            "sub_technique_name": "JAVA SCRIPT",
+            "sub_technique_name": "JAVASCRIPT",
             "sub_technique": "T1059.007",
             "description": "The GRIFFON implant is written in JScript, meaning it uses JavaScript to execute commands and scripts.",
             "tool_name": null,
@@ -186,7 +190,7 @@
                 "TA0002"
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
-            "sub_technique_name": "JAVA SCRIPT",
+            "sub_technique_name": "JAVASCRIPT",
             "sub_technique": "T1059.007",
             "description": "the module is written in JScript, a scripting language used for command execution.",
             "tool_name": null,
@@ -451,7 +455,7 @@
             "id": "019",
             "source": "TEXT",
             "tactic_name": [
-                "PERISTENCE",
+                "PERSISTENCE",
                 "PRIVILEGE ESCALATION"
             ],
             "tactic": [
@@ -459,7 +463,7 @@
                 "TA0004"
             ],
             "technique_name": "BOOT OR LOGON AUTOSTART EXECUTION",
-            "sub_technique_name": "REGISTRY RUN KEYS/START FOLDER",
+            "sub_technique_name": "REGISTRY RUN KEYS / STARTUP FOLDER",
             "sub_technique": "T1547.001",
             "description": "storing an instance of the GRIFFON implant in the registry",
             "tool_name": null,

@@ -132,10 +132,10 @@
             "id": "006",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "COMMAND AND CONTROL"
             ],
             "tactic": [
-                null
+                "TA0011"
             ],
             "technique_name": "APPLICATION LAYER PROTOCOL",
             "sub_technique_name": "WEB PROTOCOLS",

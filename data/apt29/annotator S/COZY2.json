@@ -30,7 +30,7 @@
             "id": "002",
             "source": "TEXT",
             "tactic_name": [
-                "RESOURCE DEVELOPMENTE"
+                "RESOURCE DEVELOPMENT"
             ],
             "tactic": [
                 "TA0042"
@@ -110,7 +110,7 @@
             ],
             "technique_name": "USER EXECUTION",
             "sub_technique_name": "MALICIOUS FILE",
-            "sub_technique": "T1204.001",
+            "sub_technique": "T1204.002",
             "description": "An adversary may rely upon a user clicking a malicious file in order to gain execution.",
             "tool_name": null,
             "tool": null,
@@ -135,7 +135,7 @@
             ],
             "technique_name": "USER EXECUTION",
             "sub_technique_name": "MALICIOUS FILE",
-            "sub_technique": "T1204.001",
+            "sub_technique": "T1204.002",
             "description": "An adversary may rely upon a user clicking a malicious file in order to gain execution.",
             "tool_name": null,
             "tool": null,
@@ -291,7 +291,7 @@
     },
     {
         "context": "These #les are stored within an 217kb encrypted cab #le in the dropper's resources under the name \"A\". The cab #le was encrypted and decrypted using a simple xor cipher with a rotating 16 byte key",
-        "technique": "T1027",
+        "technique": "T1140",
         "metadata": {
             "page_number": 5,
             "id": "012",
@@ -659,7 +659,7 @@
     },
     {
         "context": "The standard win32 api CryptDecrypt uses rc4 to decrypt this blob into a hardcoded c2, url path, and url parameters listed below with a simple 140-bit key",
-        "technique": "T1027",
+        "technique": "T1140",
         "metadata": {
             "page_number": 13,
             "id": "031",

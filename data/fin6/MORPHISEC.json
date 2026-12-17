@@ -622,7 +622,7 @@
     },
     {
         "context": "shellcode backdoor beacon with PowerShell and Mimikatz functionality",
-        "technique": "T10003",
+        "technique": "T1003",
         "metadata": {
             "page_number": 7,
             "id": "024",
@@ -760,9 +760,9 @@
             "tactic": [
                 "TA0011"
             ],
-            "technique_name": "APPLICAITON LAYER PROTOCOL",
+            "technique_name": "APPLICATION LAYER PROTOCOL",
             "sub_technique_name": "DNS",
-            "sub_technique": "1071.004",
+            "sub_technique": "T1071.004",
             "description": "Using DNS tunneling to exfiltrate data.",
             "tool_name": null,
             "tool": null,

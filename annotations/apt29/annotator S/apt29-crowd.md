@@ -11,7 +11,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.001)
+   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.002)
 
    DESCRIPTION: Adversaries may send spearphishing emails with a malicious link in an attempt to gain access to victim systems.
 

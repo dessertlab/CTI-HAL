@@ -290,7 +290,7 @@
             ],
             "technique_name": "SYSTEM BINARY PROXY EXECUTION",
             "sub_technique_name": "RUNDLL32",
-            "sub_technique": "T1070.011",
+            "sub_technique": "T1218.011",
             "description": "The PowerDuke backdoor file is dropped with persistence via HKCU Run Key and executed via rundll32.exe.",
             "tool_name": null,
             "tool": null,

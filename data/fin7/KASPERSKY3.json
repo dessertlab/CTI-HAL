@@ -252,10 +252,10 @@
             "id": "017",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "PERSISTENCE"
             ],
             "tactic": [
-                null
+                "TA0003"
             ],
             "technique_name": "BOOT OR LOGON AUTOSTART EXECUTION",
             "sub_technique_name": null,

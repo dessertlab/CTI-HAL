@@ -32,7 +32,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEARPHISHING VIA SERVICE (T1566.002)
+   SUB-TECHNIQUE: SPEARPHISHING VIA SERVICE (T1566.003)
 
    DESCRIPTION: This technique involves using social engineering over a phone call to persuade the victim to open a malicious email attachment. The attacker's follow-up call to confirm the document was opened adds another layer of social engineering to ensure the malicious payload is executed.
 
@@ -49,7 +49,7 @@
 
    SOURCE: TEXT
 
-   TACTIC: EXECUTION (TA0003)
+   TACTIC: EXECUTION (TA0002)
 
    TECHNIQUE: USER EXECUTION (T1204)
 
@@ -204,7 +204,7 @@
 
    TACTIC: DISCOVERY (TA0007)
 
-   TECHNIQUE: PROCESS DISCOVERY DESCRIPTION (T1057)
+   TECHNIQUE: PROCESS DISCOVERY (T1057)
 
    SUB-TECHNIQUE: -
 
@@ -321,7 +321,7 @@
 
    TACTIC: DISCOVERY (TA0007)
 
-   TECHNIQUE: NETWORK SERVICE SCANNING (T1046)
+   TECHNIQUE: NETWORK SERVICE DISCOVERY (T1046)
 
    SUB-TECHNIQUE: -
 

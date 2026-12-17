@@ -238,7 +238,7 @@
 
    TECHNIQUE: SYSTEM BINARY PROXY EXECUTION (T1218)
 
-   SUB-TECHNIQUE: RUNDLL32 (T1070.011)
+   SUB-TECHNIQUE: RUNDLL32 (T1218.011)
 
    DESCRIPTION: The PowerDuke backdoor file is dropped with persistence via HKCU Run Key and executed via rundll32.exe.
 

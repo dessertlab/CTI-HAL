@@ -225,7 +225,7 @@
                 "DISCOVERY"
             ],
             "tactic": [
-                null
+                "TA0007"
             ],
             "technique_name": "SYSTEM INFORMATION DISCOVERY",
             "sub_technique_name": null,
@@ -274,7 +274,7 @@
                 "TA0003"
             ],
             "technique_name": "BOOT OR LOGON AUTOSTART EXECUTION",
-            "sub_technique_name": "REGISTRY RUN KEYS/STARTUP FOLDER",
+            "sub_technique_name": "REGISTRY RUN KEYS / STARTUP FOLDER",
             "sub_technique": "T1547.001",
             "description": "Persistence via the Run registry key",
             "tool_name": null,

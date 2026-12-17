@@ -136,7 +136,7 @@
                 "TA0003"
             ],
             "technique_name": "EVENT TRIGGERED EXECUTION",
-            "sub_technique_name": "WMI EVENT SUBSCRIPTION",
+            "sub_technique_name": "WINDOWS MANAGEMENT INSTRUMENTATION EVENT SUBSCRIPTION",
             "sub_technique": "T1546.003",
             "description": "Adversaries may establish persistence and elevate privileges by executing malicious content triggered by a Windows Management Instrumentation (WMI) event subscription.",
             "tool_name": null,
@@ -147,7 +147,7 @@
     },
     {
         "context": "The subscription was con#gured to run a PowerShell command that read, decrypted, and executed the backdoor code directly from the new WMI prope%y.",
-        "technique": "T1027",
+        "technique": "T1140",
         "metadata": {
             "page_number": 4,
             "id": "005",
@@ -389,7 +389,7 @@
                 "TA0011"
             ],
             "technique_name": "ENCRYPTED CHANNEL",
-            "sub_technique_name": "SYMMETIC CRYPTOGRAPHY (T1573.001), ASYMMETIC CRYPTOGRAPHY",
+            "sub_technique_name": "SYMMETRIC CRYPTOGRAPHY (T1573.001), ASYMMETRIC CRYPTOGRAPHY",
             "sub_technique": "T1573.002",
             "description": "to the use of asymmetric encryption algorithms, such as RSA, and symmetric encryption algorithms, such as AES, to protect communications, making it more difficult for defenders to monitor and intercept communications.",
             "tool_name": null,
@@ -459,7 +459,7 @@
             ],
             "technique_name": "APPLICATION LAYER PROTOCOL",
             "sub_technique_name": "WEB PROTOCOLS",
-            "sub_technique": "T1546.001",
+            "sub_technique": "T1071.001",
             "description": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic.",
             "tool_name": [
                 "POSHSPY"

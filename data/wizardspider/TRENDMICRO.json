@@ -10,7 +10,7 @@
                 "INITIAL ACCESS"
             ],
             "tactic": [
-                "TA0002"
+                "TA0001"
             ],
             "technique_name": "PHISHING",
             "sub_technique_name": "SPEARPHISHING ATTACHMENT",
@@ -402,7 +402,7 @@
     },
     {
         "context": "which allows the module to retrieve information such as the Hostname and Username, and Private Key Files used for authentication",
-        "technique": "T1522",
+        "technique": "T1552",
         "metadata": {
             "page_number": 5,
             "id": "014",
@@ -415,7 +415,7 @@
             ],
             "technique_name": "UNSECURED CREDENTIALS",
             "sub_technique_name": "PRIVATE KEYS",
-            "sub_technique": "T1522.004",
+            "sub_technique": "T1552.004",
             "description": "Retrieving PuTTY private keys used for SSH authentication.",
             "tool_name": null,
             "tool": null,

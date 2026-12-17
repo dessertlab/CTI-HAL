@@ -92,12 +92,12 @@
             "id": "004",
             "source": "TEXT",
             "tactic_name": [
-                "CREDENTIALS ACCESS"
+                "CREDENTIAL ACCESS"
             ],
             "tactic": [
                 "TA0006"
             ],
-            "technique_name": "CREDENTIAL FROM PASSWORD STORES",
+            "technique_name": "CREDENTIALS FROM PASSWORD STORES",
             "sub_technique_name": null,
             "sub_technique": null,
             "description": "TrickBot's pwgrab module",
@@ -121,7 +121,7 @@
             "id": "035",
             "source": "TEXT",
             "tactic_name": [
-                "CREDENTIALS ACCESS"
+                "CREDENTIAL ACCESS"
             ],
             "tactic": [
                 "TA0006"
@@ -153,7 +153,7 @@
             "tactic": [
                 "TA0002"
             ],
-            "technique_name": "COMMAND AND SCRIPTING",
+            "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "POWERSHELL",
             "sub_technique": "T1059.001",
             "description": "Tunneling PowerShell Empire traffic",
@@ -178,7 +178,7 @@
             "tactic": [
                 "TA0002"
             ],
-            "technique_name": "COMMAND AND SCRIPTING",
+            "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "POWERSHELL",
             "sub_technique": "T1059.001",
             "description": "Use of obfuscated PowerShell scripts to avoid detection.",
@@ -292,7 +292,7 @@
             "id": "011",
             "source": "TEXT",
             "tactic_name": [
-                "INITAL ACCESS",
+                "INITIAL ACCESS",
                 "PERSISTENCE",
                 "PRIVILEGE ESCALATION",
                 "DEFENSE EVASION"
@@ -326,7 +326,7 @@
             "tactic": [
                 "TA0002"
             ],
-            "technique_name": "COMMAND AND SCRIPTING",
+            "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "POWERSHELL",
             "sub_technique": "T1059.001",
             "description": "Downloading and installing PowerShell Empire for post-exploitation activities.",
@@ -399,7 +399,7 @@
             "tactic": [
                 "TA0002"
             ],
-            "technique_name": "EXECUTION THROUGH API",
+            "technique_name": "NATIVE API",
             "sub_technique_name": null,
             "sub_technique": null,
             "description": "Using batch scripts to terminate processes/services and remove backups before executing the Ryuk binary.",
@@ -564,7 +564,7 @@
             "tactic": [
                 "TA0005"
             ],
-            "technique_name": "INDICATOR REMOVAL ON HOST",
+            "technique_name": "INDICATOR REMOVAL",
             "sub_technique_name": "FILE DELETION",
             "sub_technique": "T1070.004",
             "description": "Deleting the dropper when executed",
@@ -763,8 +763,8 @@
             "tactic": [
                 "TA0003"
             ],
-            "technique_name": "BOOT OR LOGON AUOSTART EXECUTION",
-            "sub_technique_name": "REGISTRY RUN KEYS/STARTUP FOLDER",
+            "technique_name": "BOOT OR LOGON AUTOSTART EXECUTION",
+            "sub_technique_name": "REGISTRY RUN KEYS / STARTUP FOLDER",
             "sub_technique": "T1547.001",
             "description": "This technique is used by Ryuk to ensure persistence by modifying the Windows Registry Run key to execute its payload on startup.",
             "tool_name": null,

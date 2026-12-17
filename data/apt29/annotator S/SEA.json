@@ -300,7 +300,7 @@
     },
     {
         "context": "This data is then base64-decoded with additional characters ('-_') prior to being decrypted via RC4 using the previously discussed key.",
-        "technique": "T1027",
+        "technique": "T1140",
         "metadata": {
             "page_number": 10,
             "id": "011",

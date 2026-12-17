@@ -11,7 +11,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.001)
+   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.002)
 
    DESCRIPTION: Adversaries may send spearphishing emails with a malicious link in an attempt to gain access to victim systems.
 
@@ -133,7 +133,7 @@
 
    TECHNIQUE: PROCESS INJECTION (T1055)
 
-   SUB-TECHNIQUE: DLL INJECTION (T1055.001)
+   SUB-TECHNIQUE: DYNAMIC-LINK LIBRARY INJECTION (T1055.001)
 
    DESCRIPTION: Adversaries may inject dynamic-link libraries (DLLs).
 

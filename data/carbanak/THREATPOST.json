@@ -115,7 +115,7 @@
             "tactic": [
                 "TA0042"
             ],
-            "technique_name": "DEVELOP CAPABITILITES",
+            "technique_name": "DEVELOP CAPABILITIES",
             "sub_technique_name": "MALWARE",
             "sub_technique": "T1587.001",
             "description": "use of a malware based on the Cobalt Strike penetration testing sofware",

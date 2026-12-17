@@ -222,7 +222,7 @@
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "POWERSHELL",
-            "sub_technique": "T1059.002",
+            "sub_technique": "T1059.001",
             "description": "The use of a PowerShell command to execute additional code.",
             "tool_name": null,
             "tool": null,
@@ -395,7 +395,7 @@
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "POWERSHELL",
-            "sub_technique": "T1059.002",
+            "sub_technique": "T1059.001",
             "description": "Using a PowerShell command launched from the shortcut file (LNK).",
             "tool_name": null,
             "tool": null,
@@ -536,7 +536,7 @@
             "tactic": [
                 "TA0005"
             ],
-            "technique_name": "SIGNED BINARY PROXY EXECUTION",
+            "technique_name": "SYSTEM BINARY PROXY EXECUTION",
             "sub_technique_name": "RUNDLL32",
             "sub_technique": "T1218.011",
             "description": "rubdll32.exe was used",

@@ -363,7 +363,7 @@
             "tactic": [
                 "TA0005"
             ],
-            "technique_name": "SIGNED BINARY PROXY EXECUTION",
+            "technique_name": "SYSTEM BINARY PROXY EXECUTION",
             "sub_technique_name": "RUNDLL32",
             "sub_technique": "T1218.011",
             "description": "rundll32 commands were used",

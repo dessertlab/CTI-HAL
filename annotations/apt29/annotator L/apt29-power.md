@@ -33,9 +33,9 @@
 
    SOURCE: TEXT
 
-   TACTIC: INITAL ACCESS (TA0001)
+   TACTIC: INITIAL ACCESS (TA0001)
 
-   TECHNIQUE: PHISHING (T1586)
+   TECHNIQUE: PHISHING (T1566)
 
    SUB-TECHNIQUE: -
 
@@ -56,7 +56,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEAR PHISHING LINK (T1566.002)
+   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.002)
 
    DESCRIPTION: Targeted phishing attacks that use links in emails to trick victims into clicking and downloading malicious files. This fits the description of attacks in which the Dukes send links to ZIP files containing malicious executables hosted on compromised legitimate Web servers.
 
@@ -75,7 +75,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEAR PHISHING ATTACHMENT (T1566.001)
+   SUB-TECHNIQUE: SPEARPHISHING ATTACHMENT (T1566.001)
 
    DESCRIPTION: Targeted phishing attacks that use attachments of Microsoft Office documents (.doc or .xls) to distribute malware. This fits perfectly with the description of attacks in which emails contain Word or Excel attachments.
 
@@ -130,7 +130,7 @@
 
    TACTIC: DEFENSE EVASION (TA0005)
 
-   TECHNIQUE: OBFUSCATED FILES OF INFORMATION (T1027)
+   TECHNIQUE: OBFUSCATED FILES OR INFORMATION (T1027)
 
    SUB-TECHNIQUE: STEGANOGRAPHY (T1027.003)
 
@@ -174,7 +174,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEAR PHISHING LINK (T1566.002)
+   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.002)
 
    DESCRIPTION: Use of targeted phishing links in emails to induce victims to download malicious files. Attack waves contain links to download files.
 
@@ -193,7 +193,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEAR PHISHING ATTACHMENT (T1566.001)
+   SUB-TECHNIQUE: SPEARPHISHING ATTACHMENT (T1566.001)
 
    DESCRIPTION: Sending phishing emails with malicious attachments, such as documents with malicious macros.
 
@@ -212,7 +212,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEAR PHISHING LINK (T1566.002)
+   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.002)
 
    DESCRIPTION: Use a link to a ZIP file in spear phishing emails.
 
@@ -249,7 +249,7 @@
 
    SOURCE: TEXT
 
-   TACTIC: DEFENSE EVASION (TA005)
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: VIRTUALIZATION/SANDBOX EVASION (T1497)
 
@@ -328,7 +328,7 @@
 
    SOURCE: TEXT
 
-   TACTIC: DEFENSE EVASION (TA005)
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: VIRTUALIZATION/SANDBOX EVASION (T1497)
 
@@ -370,7 +370,7 @@
 
    SOURCE: TEXT
 
-   TACTIC: DEFENSE EVASION (TA005)
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: VIRTUALIZATION/SANDBOX EVASION (T1497)
 
@@ -395,7 +395,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEAR PHISHING LINK (T1566.002)
+   SUB-TECHNIQUE: SPEARPHISHING LINK (T1566.002)
 
    DESCRIPTION: link to a ZIP file, which in turn contains a file
 
@@ -412,7 +412,7 @@
 
    SOURCE: TEXT
 
-   TACTIC: DEFENSE EVASION (TA005)
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: VIRTUALIZATION/SANDBOX EVASION (T1497)
 
@@ -452,7 +452,7 @@
 
    SOURCE: TEXT
 
-   TACTIC: DEFENSE EVASION (TA005)
+   TACTIC: DEFENSE EVASION (TA0005)
 
    TECHNIQUE: VIRTUALIZATION/SANDBOX EVASION (T1497)
 

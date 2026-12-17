@@ -7,10 +7,10 @@
             "id": "001",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "COMMAND AND CONTROL"
             ],
             "tactic": [
-                null
+                "TA0011"
             ],
             "technique_name": "REMOTE ACCESS SOFTWARE",
             "sub_technique_name": null,
@@ -112,13 +112,15 @@
             "id": "005",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "PRIVILEGE ESCALATION",
+                "DEFENSE EVASION"
             ],
             "tactic": [
-                null
+                "TA0004",
+                "TA0005"
             ],
             "technique_name": "PROCESS INJECTION",
-            "sub_technique_name": "DYNAMIC-LINK LIBRARY",
+            "sub_technique_name": "DYNAMIC-LINK LIBRARY INJECTION",
             "sub_technique": "T1055.001",
             "description": "Creating a thread to execute the bootstrap code for loading a DLL is an example of process injection. This technique is used to inject malicious code into another process's address space, which helps evade detection by running malicious code within a legitimate process.",
             "tool_name": null,
@@ -171,7 +173,7 @@
                 "TA0004"
             ],
             "technique_name": "EVENT TRIGGERED EXECUTION",
-            "sub_technique_name": "APPLICAITON SHIMMING",
+            "sub_technique_name": "APPLICATION SHIMMING",
             "sub_technique": "T1546.011",
             "description": "Application Shimming is a technique that involves modifying how applications are executed on the system by creating a custom compatibility shim. In this case, FIN7 creates a shim for services.exe to ensure the malicious payload is executed whenever the service starts, achieving persistence. This is done by adding the shim to the shim database using the sdbinst.exe tool.",
             "tool_name": null,
@@ -190,13 +192,15 @@
             "id": "008",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "PRIVILEGE ESCALATION",
+                "DEFENSE EVASION"
             ],
             "tactic": [
-                null
+                "TA0004",
+                "TA0005"
             ],
             "technique_name": "PROCESS INJECTION",
-            "sub_technique_name": "DYNAMIC-LINK LIBRARY",
+            "sub_technique_name": "DYNAMIC-LINK LIBRARY INJECTION",
             "sub_technique": "T1055.001",
             "description": "Injecting malicious code into the memory of legitimate processes such as svchost.exe, wuauclt.exe, and explorer.exe.",
             "tool_name": null,

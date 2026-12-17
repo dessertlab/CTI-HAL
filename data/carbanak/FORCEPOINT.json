@@ -7,10 +7,10 @@
             "id": "001",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "EXECUTION"
             ],
             "tactic": [
-                null
+                "TA0002"
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "VISUAL BASIC",
@@ -30,10 +30,10 @@
             "id": "002",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "EXECUTION"
             ],
             "tactic": [
-                null
+                "TA0002"
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": "VISUAL BASIC",

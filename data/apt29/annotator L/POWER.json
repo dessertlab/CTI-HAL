@@ -47,13 +47,13 @@
     },
     {
         "context": "These spear phishing messages were spoofed and made to appear to have been sent from real individuals at well-known think tanks in the United States and Europe",
-        "technique": "T1586",
+        "technique": "T1566",
         "metadata": {
             "page_number": 2,
             "id": "002",
             "source": "TEXT",
             "tactic_name": [
-                "INITAL ACCESS"
+                "INITIAL ACCESS"
             ],
             "tactic": [
                 "TA0001"
@@ -82,7 +82,7 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEAR PHISHING LINK",
+            "sub_technique_name": "SPEARPHISHING LINK",
             "sub_technique": "T1566.002",
             "description": "Targeted phishing attacks that use links in emails to trick victims into clicking and downloading malicious files. This fits the description of attacks in which the Dukes send links to ZIP files containing malicious executables hosted on compromised legitimate Web servers.",
             "tool_name": null,
@@ -105,7 +105,7 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEAR PHISHING ATTACHMENT",
+            "sub_technique_name": "SPEARPHISHING ATTACHMENT",
             "sub_technique": "T1566.001",
             "description": "Targeted phishing attacks that use attachments of Microsoft Office documents (.doc or .xls) to distribute malware. This fits perfectly with the description of attacks in which emails contain Word or Excel attachments.",
             "tool_name": null,
@@ -173,7 +173,7 @@
             "tactic": [
                 "TA0005"
             ],
-            "technique_name": "OBFUSCATED FILES OF INFORMATION",
+            "technique_name": "OBFUSCATED FILES OR INFORMATION",
             "sub_technique_name": "STEGANOGRAPHY",
             "sub_technique": "T1027.003",
             "description": "Use of steganography to hide data within legitimate files. In this case, backdoor components are hidden within PNG images.",
@@ -224,7 +224,7 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEAR PHISHING LINK",
+            "sub_technique_name": "SPEARPHISHING LINK",
             "sub_technique": "T1566.002",
             "description": "Use of targeted phishing links in emails to induce victims to download malicious files. Attack waves contain links to download files.",
             "tool_name": null,
@@ -247,7 +247,7 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEAR PHISHING ATTACHMENT",
+            "sub_technique_name": "SPEARPHISHING ATTACHMENT",
             "sub_technique": "T1566.001",
             "description": "Sending phishing emails with malicious attachments, such as documents with malicious macros.",
             "tool_name": null,
@@ -270,7 +270,7 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEAR PHISHING LINK",
+            "sub_technique_name": "SPEARPHISHING LINK",
             "sub_technique": "T1566.002",
             "description": "Use a link to a ZIP file in spear phishing emails.",
             "tool_name": null,
@@ -318,7 +318,7 @@
                 "DEFENSE EVASION"
             ],
             "tactic": [
-                "TA005"
+                "TA0005"
             ],
             "technique_name": "VIRTUALIZATION/SANDBOX EVASION",
             "sub_technique_name": null,
@@ -414,7 +414,7 @@
                 "DEFENSE EVASION"
             ],
             "tactic": [
-                "TA005"
+                "TA0005"
             ],
             "technique_name": "VIRTUALIZATION/SANDBOX EVASION",
             "sub_technique_name": null,
@@ -464,7 +464,7 @@
                 "DEFENSE EVASION"
             ],
             "tactic": [
-                "TA005"
+                "TA0005"
             ],
             "technique_name": "VIRTUALIZATION/SANDBOX EVASION",
             "sub_technique_name": null,
@@ -492,7 +492,7 @@
                 "TA0001"
             ],
             "technique_name": "PHISHING",
-            "sub_technique_name": "SPEAR PHISHING LINK",
+            "sub_technique_name": "SPEARPHISHING LINK",
             "sub_technique": "T1566.002",
             "description": "link to a ZIP file, which in turn contains a file",
             "tool_name": null,
@@ -514,7 +514,7 @@
                 "DEFENSE EVASION"
             ],
             "tactic": [
-                "TA005"
+                "TA0005"
             ],
             "technique_name": "VIRTUALIZATION/SANDBOX EVASION",
             "sub_technique_name": null,
@@ -566,7 +566,7 @@
                 "DEFENSE EVASION"
             ],
             "tactic": [
-                "TA005"
+                "TA0005"
             ],
             "technique_name": "VIRTUALIZATION/SANDBOX EVASION",
             "sub_technique_name": null,

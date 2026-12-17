@@ -11,7 +11,7 @@
 
    TECHNIQUE: PHISHING (T1566)
 
-   SUB-TECHNIQUE: SPEARPHISHIN VIA SERVICE (T1566.002)
+   SUB-TECHNIQUE: SPEARPHISHING VIA SERVICE (T1566.003)
 
    DESCRIPTION: APT34's use of LinkedIn messages to deliver booby-trapped job opportunity documents is an example of spearphishing via a service
 
@@ -82,7 +82,7 @@
 
    SOURCE: TEXT
 
-   TACTIC:
+   TACTIC: COMMAND AND CONTROL (TA0011)
 
    TECHNIQUE: APPLICATION LAYER PROTOCOL (T1071)
 

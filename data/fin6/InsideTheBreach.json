@@ -33,7 +33,7 @@
                 "COLLECTION"
             ],
             "tactic": [
-                "T0009"
+                "TA0009"
             ],
             "technique_name": "INPUT CAPTURE",
             "sub_technique_name": null,

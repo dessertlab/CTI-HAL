@@ -33,10 +33,10 @@
             "id": "002",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "EXECUTION"
             ],
             "tactic": [
-                null
+                "TA0002"
             ],
             "technique_name": "COMMAND AND SCRIPTING INTERPRETER",
             "sub_technique_name": null,
@@ -64,7 +64,7 @@
             "tactic": [
                 "TA0005"
             ],
-            "technique_name": "OFUSCATED FILES OR INFORMATION",
+            "technique_name": "OBFUSCATED FILES OR INFORMATION",
             "sub_technique_name": null,
             "sub_technique": null,
             "description": "FIN7 uses techniques such as file obfuscation to avoid detection by traditional security tools.",
@@ -134,14 +134,14 @@
             "id": "006",
             "source": "TEXT",
             "tactic_name": [
-                ""
+                "COMMAND AND CONTROL"
             ],
             "tactic": [
-                null
+                "TA0011"
             ],
             "technique_name": "APPLICATION LAYER PROTOCOL",
             "sub_technique_name": "WEB PROTOCOLS",
-            "sub_technique": "T1071.011",
+            "sub_technique": "T1071.001",
             "description": "FIN7's malware uses legitimate web protocols such as HTTP/HTTPS to communicate with its command-and-control servers.",
             "tool_name": null,
             "tool": null,

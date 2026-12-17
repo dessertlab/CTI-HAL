@@ -204,7 +204,7 @@
 
    TECHNIQUE: DYNAMIC RESOLUTION (T1568)
 
-   SUB-TECHNIQUE: DOMANI GENERATION ALGORITHM (T1568.002)
+   SUB-TECHNIQUE: DOMAIN GENERATION ALGORITHMS (T1568.002)
 
    DESCRIPTION: DGA is a technique where malware generates a list of domain names based on a specific algorithm. The malware uses these generated domains to contact its C2 server, which can be effective in evading domain blacklists and takedown efforts.
 
@@ -222,7 +222,7 @@
 
    TACTIC: COMMAND AND CONTROL (TA0011)
 
-   TECHNIQUE: FALLBACK CHANNEL (T1008)
+   TECHNIQUE: FALLBACK CHANNELS (T1008)
 
    SUB-TECHNIQUE: -
 
