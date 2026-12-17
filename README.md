@@ -1,6 +1,6 @@
 # Overview
 
-Organizations are increasingly targeted by Advanced Persistent Threats (APTs), which involve complex, multi-stage tactics and diverse techniques. Cyber Threat Intelligence (CTI) sources, such as incident reports and security blogs, provide valuable insights, but are often unstructured and in natural language, making it difficult to automatically extract information. Recent studies have explored the use of AI to perform automatic extraction from CTI data, leveraging existing CTI datasets for performance evaluation and fine-tuning. However, they present challenges and limitations that impact their effectiveness. To overcome these issues, we introduce a novel dataset (CTI-HAL) manually constructed from CTI reports and structured according to the MITRE ATT&CK framework.
+Organizations are increasingly targeted by Advanced Persistent Threats (APTs), which involve complex, multi-stage tactics and diverse techniques. Cyber Threat Intelligence (CTI) sources, such as incident reports and security blogs, provide valuable insights, but are often unstructured and in natural language, making it difficult to automatically extract information. Recent studies have explored the use of AI to perform automatic extraction from CTI data, leveraging existing CTI datasets for performance evaluation and fine-tuning. However, they present challenges and limitations that impact their effectiveness. To overcome these issues, we introduce a novel dataset (CTI-HAL) manually constructed from CTI reports and structured according to the MITRE ATT&CK® framework.
 
 If you use CTI-HAL in your research, please cite the following paper:
 
@@ -62,23 +62,23 @@ This dataset contains multiple reports related to various cyber threat groups. B
 | [FIN6 group goes from compromising PoS systems to deploying ransomware](https://social.cyware.com/news/fin6-group-goes-from-compromising-pos-systems-to-deploying-ransomware-3e9d0691) | FIN6-Cyware.pdf | CYWARE |
 | [Navigating the MAZE: Tactics, Techniques and Procedures Associated With MAZE Ransomware Incidents](https://cloud.google.com/blog/topics/threat-intelligence/tactics-techniques-procedures-associated-with-maze-ransomware-incidents/) | FIN6-Maze.pdf | MAZE |
 | [New Global Cyber Attack on Point of Sale Systems](https://blog.morphisec.com/new-global-attack-on-point-of-sale-systems) | FIN6-Morphisec.pdf | MORPHISEC |
-| [ITG08 (aka FIN6) Partners With TrickBot Gang, Uses Anchor Framework](https://securityintelligence.com/posts/itg08-aka-fin6-partners-with-trickbot-gang-uses-anchor-framework/) | FIN6-Security_Intelligence_8.pdf | SECURITYINTELLIGENCE8 |
-| [More_eggs, Anyone? Threat Actor ITG08 Strikes Again](https://securityintelligence.com/posts/more_eggs-anyone-threat-actor-itg08-strikes-again/) | FIN6-SecurityIntelligence_9.pdf | SECURITYINTELLIGENCE9 |
-| [Pick-Six: Intercepting a FIN6 Intrusion, an Actor Recently Tied to Ryuk and LockerGoga Ransomware](https://cloud.google.com/blog/topics/threat-intelligence/pick-six-intercepting-a-fin6-intrusion/) | Pick-Six Intercepting a FIN6 Intrusion.pdf | PICKSIX |
-| [Another Victim Of The Magecart Assault Emerges: Newegg](https://malware.news/t/another-victim-of-the-magecart-assault-emerges-newegg/22888) | AnotherVictimOfTheMagecartAssaultEmerges.pdf | ANOTHERVICTIM |
-| [Inside the Breach of British Airways: How 22 Lines of Code Claimed 380,000 Victims. How We Used Machine Learning to to Pinpoint the Magecart Crime Syndicate.](https://schoenbaum.medium.com/inside-the-breach-of-british-airways-how-22-lines-of-code-claimed-380-000-victims-8ce1582801a0) | InsideTheBreachOfBritishAirways.pdf | INSIDETHEBREACH |
-| [Magecart Card Skimmers Injected Into Online Shops](https://www.trendmicro.com/en_us/research/19/j/fin6-compromised-e-commerce-platform-via-magecart-to-inject-credit-card-skimmers-into-thousands-of-online-shops.html) | MagecartCardSkimmersInjectedIntoOnlineShops.pdf | MAGECARTCARDSKIMMERS |
-| [Fake Jobs: Campaigns Delivering More_eggs Backdoor via Fake Job Offers](https://www.proofpoint.com/us/threat-insight/post/fake-jobs-campaigns-delivering-moreeggs-backdoor-fake-job-offers) | MoreEggsBackdoorProofpoint.pdf | MOREEGGS |
+| [ITG08 (aka FIN6) Partners With TrickBot Gang, Uses Anchor Framework](https://securityintelligence.com/posts/itg08-aka-fin6-partners-with-trickbot-gang-uses-anchor-framework/) | FIN6-Security_Intelligence_8.pdf | SecurityIntelligence8 |
+| [More_eggs, Anyone? Threat Actor ITG08 Strikes Again](https://securityintelligence.com/posts/more_eggs-anyone-threat-actor-itg08-strikes-again/) | FIN6-SecurityIntelligence_9.pdf | SecurityIntelligence9 |
+| [Pick-Six: Intercepting a FIN6 Intrusion, an Actor Recently Tied to Ryuk and LockerGoga Ransomware](https://cloud.google.com/blog/topics/threat-intelligence/pick-six-intercepting-a-fin6-intrusion/) | Pick-Six Intercepting a FIN6 Intrusion.pdf | PICK |
+| [Another Victim Of The Magecart Assault Emerges: Newegg](https://malware.news/t/another-victim-of-the-magecart-assault-emerges-newegg/22888) | AnotherVictimOfTheMagecartAssaultEmerges.pdf | AnotherVictim |
+| [Inside the Breach of British Airways: How 22 Lines of Code Claimed 380,000 Victims. How We Used Machine Learning to to Pinpoint the Magecart Crime Syndicate.](https://schoenbaum.medium.com/inside-the-breach-of-british-airways-how-22-lines-of-code-claimed-380-000-victims-8ce1582801a0) | InsideTheBreachOfBritishAirways.pdf | InsideTheBreach |
+| [Magecart Card Skimmers Injected Into Online Shops](https://www.trendmicro.com/en_us/research/19/j/fin6-compromised-e-commerce-platform-via-magecart-to-inject-credit-card-skimmers-into-thousands-of-online-shops.html) | MagecartCardSkimmersInjectedIntoOnlineShops.pdf | MAGECART |
+| [Fake Jobs: Campaigns Delivering More_eggs Backdoor via Fake Job Offers](https://www.proofpoint.com/us/threat-insight/post/fake-jobs-campaigns-delivering-moreeggs-backdoor-fake-job-offers) | MoreEggsBackdoorProofpoint.pdf | MoreEggs |
 
 ## FIN7 Reports
 
 | Title | Document | Identifier |
 |---|---|---|
-| [Cyberthreats to financial institutions 2020: Overview and predictions](https://securelist.com/financial-predictions-2020/95388/) | Cyberthreats to financial institutions 2020_ Overview and predictions _ Securelist.pdf | KASPERKY1 |
+| [Cyberthreats to financial institutions 2020: Overview and predictions](https://securelist.com/financial-predictions-2020/95388/) | Cyberthreats to financial institutions 2020_ Overview and predictions _ Securelist.pdf | KASPERSKY1 |
 | [Mahalo FIN7: Responding to the Criminal Operators’ New Tools and Techniques](https://cloud.google.com/blog/topics/threat-intelligence/mahalo-fin7-responding-to-new-tools-and-techniques/) | Mahalo FIN7_ Responding to the Criminal Operators' New Tools and Techniques _ Mandiant _ Google Cloud Blog.pdf | FIREEYE1 |
 | [Deep Insight into “FIN7” Malware Chain: From Office Macro Malware to Lightweight JS Loader](https://www.sentinelone.com/labs/deep-insight-into-fin7-malware-chain-from-office-macro-malware-to-lightweight-js-loader/) | Deep Insight into “FIN7” Malware Chain_ From Office Macro Malware to Lightweight JS Loader - SentinelLabs.pdf | SENTINELONE |
-| [FIN7.5: the infamous cybercrime rig “FIN7” continues its activities](https://securelist.com/fin7-5-the-infamous-cybercrime-rig-fin7-continues-its-activities/90703/) | FIN7.5_ the infamous cybercrime rig “FIN7” continues its activities _ Securelist.pdf | KASPERKY2 |
-| [FIN7 Revisited: Inside Astra Panel and SQLRat Malware](https://flashpoint.io/blog/fin7-revisited-inside-astra-panel-and-sqlrat-malware/) | Tesi — FIN7 Revisited_ Inside Astra Panel and SQLRat Malware _ Flashpoint.pdf | KASPERKY3 |
+| [FIN7.5: the infamous cybercrime rig “FIN7” continues its activities](https://securelist.com/fin7-5-the-infamous-cybercrime-rig-fin7-continues-its-activities/90703/) | FIN7.5_ the infamous cybercrime rig “FIN7” continues its activities _ Securelist.pdf | KASPERSKY2 |
+| [FIN7 Revisited: Inside Astra Panel and SQLRat Malware](https://flashpoint.io/blog/fin7-revisited-inside-astra-panel-and-sqlrat-malware/) | FIN7 Revisited_ Inside Astra Panel and SQLRat Malware _ Flashpoint.pdf | KASPERSKY3 |
 | [Profile of an Adversary – FIN7](https://www.deepwatch.com/labs/profile-of-an-adversary-fin7/) | Profile of an Adversary - FIN7 _ Deepwatch.pdf | DEEPWATCH |
 | [FIN7 Not Finished – Morphisec Spots New Campaign](https://blog.morphisec.com/fin7-not-finished-morphisec-spots-new-campaign) | FIN7 Not Finished – Morphisec Spots New Campaign.pdf | FIREEYE3 |
 | [On the Hunt for FIN7: Pursuing an Enigmatic and Evasive Global Criminal Operation](https://cloud.google.com/blog/topics/threat-intelligence/fin7-pursuing-an-enigmatic-and-evasive-global-criminal-operation/) | On the Hunt for FIN7_ Pursuing an Enigmatic and Evasive Global Criminal Operation _ Mandiant _ Google Cloud Blog.pdf | FIREEYE2 |
@@ -110,14 +110,14 @@ This dataset contains multiple reports related to various cyber threat groups. B
 
 | Title | Document | Identifier |
 |---|---|---|
-| [Six Russian GRU Officers Charged in Connection with Worldwide Deployment of Destructive Malware and Other Disruptive Actions in Cyberspace](https://www.justice.gov/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and) | SixRussianGRUOfficers.pdf | SIXRUSSIANGRUOFFICERS |
-| [Carbon Black Threat Research Technical Analysis: Petya / NotPetya Ransomware](https://blogs.vmware.com/security/2017/06/carbon-black-threat-research-technical-analysis-petya-notpetya-ransomware.html) | CarbonBlack.pdf | CARBONBLACK |
-| [CRASHOVERRIDE Analysis of the Threat to Electric Grid Operations](https://www.dragos.com/wp-content/uploads/CrashOverride-01.pdf) | CrashOverride.pdf | CRASHOVERRIDE |
-| [Mapping MITRE ATT&CK to SandWorm APT’s Global Campaign](https://www.reliaquest.com/blog/mapping-mitre-attck-to-sandworm-apts-global-campaign/) | MappingMITREToSandWormAPT.pdf | MAPPINGMITRETOSANDWORMAPT |
-| [ExPetr/Petya/NotPetya is a Wiper, Not Ransomware](https://securelist.com/expetrpetyanotpetya-is-a-wiper-not-ransomware/78902/) | NotPetya.pdf | NOTPETYA |
-| [Olympic Destroyer Takes Aim At Winter Olympics](https://blog.talosintelligence.com/olympic-destroyer/) | OlympicDestroyer.pdf | OLYMPICDESTROYER |
-| [Cyber-Attack Against Ukrainian Critical Infrastructure](https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01) | UkrainianCriticalInfrastructure.pdf | UKRAINIANCRITICALINFRASTRUCTURE |
-| [Sandworm Team and the Ukrainian Power Authority Attacks](https://cloud.google.com/blog/topics/threat-intelligence/ukraine-and-sandworm-team/) | UkrainianPowerAuthorityAttacks.pdf | UKRAINIANPOWERAUTHORITYATTACKS |
+| [Six Russian GRU Officers Charged in Connection with Worldwide Deployment of Destructive Malware and Other Disruptive Actions in Cyberspace](https://www.justice.gov/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and) | SixRussianGRUOfficers.pdf | SixRussianGRUOfficers |
+| [Carbon Black Threat Research Technical Analysis: Petya / NotPetya Ransomware](https://blogs.vmware.com/security/2017/06/carbon-black-threat-research-technical-analysis-petya-notpetya-ransomware.html) | CarbonBlack.pdf | CarbonBlack |
+| [CRASHOVERRIDE Analysis of the Threat to Electric Grid Operations](https://www.dragos.com/wp-content/uploads/CrashOverride-01.pdf) | CrashOverride.pdf | CrashOverride |
+| [Mapping MITRE ATT&CK to SandWorm APT’s Global Campaign](https://www.reliaquest.com/blog/mapping-mitre-attck-to-sandworm-apts-global-campaign/) | MappingMITREToSandWormAPT.pdf | MappingMitreToSandwormAPT |
+| [ExPetr/Petya/NotPetya is a Wiper, Not Ransomware](https://securelist.com/expetrpetyanotpetya-is-a-wiper-not-ransomware/78902/) | NotPetya.pdf | NotPetya |
+| [Olympic Destroyer Takes Aim At Winter Olympics](https://blog.talosintelligence.com/olympic-destroyer/) | OlympicDestroyer.pdf | OlympicDestroyer |
+| [Cyber-Attack Against Ukrainian Critical Infrastructure](https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01) | UkrainianCriticalInfrastructure.pdf | UkrainianCriticalInfrastructure |
+| [Sandworm Team and the Ukrainian Power Authority Attacks](https://cloud.google.com/blog/topics/threat-intelligence/ukraine-and-sandworm-team/) | UkrainianPowerAuthorityAttacks.pdf | UkrainianPowerAuthorityAttacks |
 
 ## WIZARDSPIDER Reports
 
@@ -126,6 +126,14 @@ This dataset contains multiple reports related to various cyber threat groups. B
 | [Trickbot Adds Credential-Grabbing Capabilities](https://www.trendmicro.com/en_us/research/19/b/trickbot-adds-remote-application-credential-grabbing-capabilities-to-its-repertoire.html) | Trickbot Adds Credential-Grabbing Capabilities - Trend Micro (US).pdf | TRENDMICRO |
 | [Big Game Hunting with Ryuk: Another Lucrative Targeted Ransomware](https://www.crowdstrike.com/en-us/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/) | What is Ryuk Ransomware_ The Complete Breakdown.pdf | CROWD |
 | [Ryuk wakes from hibernation; FBI, DHS warn of healthcare attacks](https://www.cybersecuritydive.com/news/Ryuk-FBI-DHS-ransomware-healthcare/587961/) | Ryuk wakes from hibernation; FBI, DHS warn of healthcare attacks - Cybersecurity Dive.pdf | DIVE |
+
+# License
+
+The CTI-HAL annotations (technique and tactic labels, descriptions, notes, links, and dataset structure) are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE).
+
+This license does not cover third-party material. The original CTI reports (in `reports/` and `annotated reports/`) and the excerpts quoted from them (the `context` field in `data/` and the quotations in `annotations/`) remain the property of their respective owners and are included for research purposes only.
+
+This project makes use of MITRE ATT&CK®, which is subject to the [ATT&CK Terms of Use](https://attack.mitre.org/resources/legal-and-branding/terms-of-use/). © 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.
 
 # Contacts
 
