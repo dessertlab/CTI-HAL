@@ -1,7 +1,7 @@
 [
     {
         "context": "Microsoft Excel macros",
-        "technique": "T1203",
+        "technique": "T1204",
         "metadata": {
             "page_number": 5,
             "id": "001",
@@ -12,9 +12,9 @@
             "tactic": [
                 "TA0002"
             ],
-            "technique_name": "EXPLOITATION FOR CLIENT EXECUTION",
+            "technique_name": "USER EXECUTION",
             "sub_technique_name": "MALICIOUS FILE",
-            "sub_technique": "T1203.002",
+            "sub_technique": "T1204.002",
             "description": "Attackers embed malicious macros within Microsoft Excel files. When a victim enables macro",
             "tool_name": null,
             "tool": null,
